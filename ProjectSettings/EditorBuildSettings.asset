@@ -1,0 +1,12 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/VoidRaid/Scenes/VoidRaid.unity
+    guid: 3b6e1d0c9a8f4e7b8c5d2a1f0e9b7c61
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
